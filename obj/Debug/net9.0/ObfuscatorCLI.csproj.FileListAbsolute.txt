@@ -1,0 +1,14 @@
+C:\Users\josem\ObfuscatorCLI\bin\Debug\net9.0\ObfuscatorCLI.exe
+C:\Users\josem\ObfuscatorCLI\bin\Debug\net9.0\ObfuscatorCLI.deps.json
+C:\Users\josem\ObfuscatorCLI\bin\Debug\net9.0\ObfuscatorCLI.runtimeconfig.json
+C:\Users\josem\ObfuscatorCLI\bin\Debug\net9.0\ObfuscatorCLI.dll
+C:\Users\josem\ObfuscatorCLI\bin\Debug\net9.0\ObfuscatorCLI.pdb
+C:\Users\josem\ObfuscatorCLI\obj\Debug\net9.0\ObfuscatorCLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josem\ObfuscatorCLI\obj\Debug\net9.0\ObfuscatorCLI.AssemblyInfoInputs.cache
+C:\Users\josem\ObfuscatorCLI\obj\Debug\net9.0\ObfuscatorCLI.AssemblyInfo.cs
+C:\Users\josem\ObfuscatorCLI\obj\Debug\net9.0\ObfuscatorCLI.csproj.CoreCompileInputs.cache
+C:\Users\josem\ObfuscatorCLI\obj\Debug\net9.0\ObfuscatorCLI.dll
+C:\Users\josem\ObfuscatorCLI\obj\Debug\net9.0\refint\ObfuscatorCLI.dll
+C:\Users\josem\ObfuscatorCLI\obj\Debug\net9.0\ObfuscatorCLI.pdb
+C:\Users\josem\ObfuscatorCLI\obj\Debug\net9.0\ObfuscatorCLI.genruntimeconfig.cache
+C:\Users\josem\ObfuscatorCLI\obj\Debug\net9.0\ref\ObfuscatorCLI.dll
